@@ -62,3 +62,7 @@ A Python-based project related to machine learning, data analysis, and working w
 
 My goal is to improve myself in backend development, API design, and system programming.  
 I want to build stronger projects using Java, Spring Boot, C++, databases, and modern software development practices.
+
+## 📫 GitHub Profile
+
+[github.com/harunbaskan](https://github.com/harunbaskan)
