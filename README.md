@@ -1,16 +1,61 @@
-## Hi there 👋
+# Hi, I'm Harun Başkan 👋
 
-<!--
-**harunbaskan/harunbaskan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Engineering student interested in backend development, APIs, Java, C++, and software systems.  
+I enjoy building practical projects, learning how systems work, and improving my programming skills through real applications.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- I am interested in backend development and RESTful API design.
+- I work with Java, C++, Python, and database technologies.
+- I enjoy developing projects related to server systems, object-oriented programming, and software architecture.
+- I am improving myself in Spring Boot, MySQL, JPA, and backend project development.
+- I like learning by building real projects and solving technical problems.
+
+## 🛠️ Technologies & Tools
+
+### Programming Languages
+- Java
+- C++
+- Python
+- JavaScript
+- Html
+- CSS
+
+### Backend & API Development
+- Spring Boot
+- RESTful APIs
+- MySQL
+- JPA / Hibernate
+- JUnit
+
+### Other Areas
+- Object-Oriented Programming
+- Server-side development
+- Network concepts
+- Data analysis
+- Machine learning basics
+- Git & GitHub
+
+## 📌 Projects
+
+### Library Management System
+A backend project developed with Java and Spring Boot.  
+It includes RESTful API structure, MySQL database usage, JPA, and unit testing with JUnit.
+
+### DNS Port Project
+A C++ project focused on DNS, HTTP/HTTPS, server concepts, and network-related programming.
+
+### Java Application Project
+A Java project focused on GUI development and object-oriented programming principles.
+
+### Machine Learning Project
+A Python-based project related to machine learning, data analysis, and working with datasets.
+
+## 🎯 My Goals
+
+My goal is to improve myself in backend development, API design, and system programming.  
+I want to build stronger projects using Java, Spring Boot, C++, databases, and modern software development practices.
+
+## 📫 GitHub Profile
+
+[github.com/harunbaskan](https://github.com/harunbaskan)
