@@ -39,24 +39,6 @@ I enjoy building practical projects, learning how systems work, and improving my
 - Machine learning basics
 - Git & GitHub
 
-## 📌 Projects
-
-### Library Management System
-
-A backend project developed with Java and Spring Boot.  
-It includes RESTful API structure, MySQL database usage, JPA, and unit testing with JUnit.
-
-### DNS Port Project
-
-A C++ project focused on DNS, HTTP/HTTPS, server concepts, and network-related programming.
-
-### Java Application Project
-
-A Java project focused on GUI development and object-oriented programming principles.
-
-### Machine Learning Project
-
-A Python-based project related to machine learning, data analysis, and working with datasets.
 
 ## 🎯 Goals
 
