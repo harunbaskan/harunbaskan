@@ -45,6 +45,4 @@ I enjoy building practical projects, learning how systems work, and improving my
 My goal is to improve myself in backend development, API design, and system programming.  
 I want to build stronger projects using Java, Spring Boot, C++, databases, and modern software development practices.
 
-## 📫 GitHub Profile
 
-[github.com/harunbaskan](https://github.com/harunbaskan)
